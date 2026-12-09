@@ -1,0 +1,32 @@
+CREATE TABLE employees (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(30),
+    location VARCHAR(30),
+    department VARCHAR(30),
+    salary INT,
+    experience INT
+);
+
+
+INSERT INTO employees VALUES
+(101, 'Sonam', 'Bangalore', 'IT', 75000, 3),
+(102, 'Rahul', 'Chennai', 'HR', 45000, 2),
+(103, 'Priya', 'Bangalore', 'IT', 90000, 5),
+(104, 'Amit', 'Mumbai', 'Finance', 65000, 4),
+(105, 'Neha', 'Hyderabad', 'Sales', 55000, 3),
+(106, 'Karan', 'Chennai', 'IT', 85000, 6),
+(107, 'Sneha', 'Pune', 'HR', 50000, 3),
+(108, 'Arjun', 'Bangalore', 'Finance', 80000, 7),
+(109, 'Pooja', 'Mumbai', 'Sales', 60000, 4),
+(110, 'Vikram', 'Hyderabad', 'IT', 95000, 8),
+(111, 'Anjali', 'Chennai', 'Finance', 70000, 5),
+(112, 'Rohit', 'Pune', 'Sales', 48000, 2),
+(113, 'Kavya', 'Bangalore', 'HR', 58000, 4),
+(114, 'Manoj', 'Mumbai', 'IT', 88000, 6),
+(115, 'Divya', 'Hyderabad', 'Finance', 75000, 5),
+(116, 'Suresh', 'Pune', 'IT', 92000, 9),
+(117, 'Meena', 'Chennai', 'Sales', 52000, 3),
+(118, 'Ajay', 'Bangalore', 'Sales', 68000, 5),
+(119, 'Swathi', 'Mumbai', 'HR', 62000, 6),
+(120, 'Deepak', 'Hyderabad', 'IT', 78000, 4);
+ 
